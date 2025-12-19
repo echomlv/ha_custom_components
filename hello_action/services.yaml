@@ -1,0 +1,12 @@
+# custom_components/hello_action/services.yaml
+
+hello:          #注册的服务名称,hass.services.async_register()中的一样
+  name: Say Hello Action  #name和description是对使用者显示的友好的描述
+  description: Handles a simple greeting service call in the custom integration.
+  fields:     #定义服务接受的参数
+    name:     #内部的字段名称,提取内容的key ATTR_NAME; call.data.get(ATTR_NAME, DEFAULT_NAME)
+      required: false #是否必填,因为这里有默认值“world”,所以否
+      example: Alice  #在UI中的示例值
+      selector: #告诉HA应该显示一个单行的输入框来输入这个值
+        text:
+          multiline: false

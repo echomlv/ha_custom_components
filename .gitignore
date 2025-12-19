@@ -1,0 +1,27 @@
+
+# pytest
+.pytest_cache
+.cache
+
+# GITHUB Proposed Python stuff:
+*.py[cod]
+__pycache__
+
+
+# Logs
+*.log
+pip-log.txt
+
+
+# venv stuff
+pyvenv.cfg
+pip-selfcheck.json
+venv
+.venv
+Pipfile*
+share/*
+/Scripts/
+
+
+*.o
+*.tmp

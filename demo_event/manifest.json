@@ -1,0 +1,9 @@
+{
+  "domain": "demo_event",
+  "name": "Demo Event Firing",
+  "version": "1.0.0",
+  "documentation": "https://www.example.com",
+  "dependencies": [],
+  "codeowners": [],
+  "requirements": []
+}
